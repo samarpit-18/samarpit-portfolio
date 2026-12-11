@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://samarpit-portfolio-ochre.vercel.app/sitemap.xml
