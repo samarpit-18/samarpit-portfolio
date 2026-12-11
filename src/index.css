@@ -1,0 +1,197 @@
+
+@import "tailwindcss";
+
+/* Global Styling */
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #0a101c;
+  color: #f1f5f9;
+}
+
+/* Text Selection */
+
+::selection {
+  background: #5eead4;
+  color: #0a101c;
+}
+
+/* Custom Scrollbar */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a101c;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #5eead4;
+}
+
+/* Homepage Animations */
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-animation {
+  animation: fadeUp 0.9s ease-out both;
+}
+
+.hero-animation-delayed {
+  animation: fadeUp 0.9s ease-out 0.3s both;
+}
+
+/* Light Mode */
+
+html[data-theme="light"] {
+  color-scheme: light;
+}
+
+[data-theme="light"] body {
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+[data-theme="light"] main {
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+[data-theme="light"] nav {
+  background-color: rgba(248, 250, 252, 0.95);
+}
+
+/* Light Mode Cards */
+
+[data-theme="light"] .bg-slate-900,
+[data-theme="light"] .bg-slate-900\/70,
+[data-theme="light"] .bg-slate-900\/80 {
+  background-color: #ffffff;
+}
+
+[data-theme="light"] .bg-slate-800\/50 {
+  background-color: #f1f5f9;
+}
+
+/* Light Mode Text */
+
+[data-theme="light"] .text-white {
+  color: #0f172a;
+}
+
+[data-theme="light"] .text-slate-200,
+[data-theme="light"] .text-slate-300 {
+  color: #334155;
+}
+
+[data-theme="light"] .text-slate-400 {
+  color: #475569;
+}
+
+[data-theme="light"] .text-slate-500 {
+  color: #64748b;
+}
+
+[data-theme="light"] .text-teal-300 {
+  color: #0f766e;
+}
+
+[data-theme="light"] .text-green-400 {
+  color: #15803d;
+}
+
+[data-theme="light"] .text-green-300 {
+  color: #15803d;
+}
+
+[data-theme="light"] .text-purple-400 {
+  color: #7e22ce;
+}
+
+[data-theme="light"] .text-blue-300 {
+  color: #1d4ed8;
+}
+
+[data-theme="light"] .text-yellow-300 {
+  color: #a16207;
+}
+
+[data-theme="light"] .from-teal-300 {
+  --tw-gradient-from: #0f766e;
+}
+
+[data-theme="light"] .to-blue-400 {
+  --tw-gradient-to: #2563eb;
+}
+
+/* Light Mode Borders */
+
+[data-theme="light"] .border-slate-800,
+[data-theme="light"] .border-slate-700,
+[data-theme="light"] .border-slate-700\/50,
+[data-theme="light"] .border-slate-600 {
+  border-color: #cbd5e1;
+}
+
+[data-theme="light"] .border-teal-300 {
+  border-color: #0f766e;
+}
+
+[data-theme="light"] .bg-slate-700 {
+  background-color: #cbd5e1;
+}
+
+[data-theme="light"] .bg-teal-300\/10 {
+  background-color: rgba(15, 118, 110, 0.08);
+}
+
+[data-theme="light"] .border-\[\#0a101c\] {
+  border-color: #f8fafc;
+}
+
+/* Light Mode Scrollbar */
+
+[data-theme="light"] ::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+[data-theme="light"] ::-webkit-scrollbar-thumb {
+  background: #94a3b8;
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
